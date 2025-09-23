@@ -24,12 +24,13 @@ const App = () => {
         <section id="about">
           <About />
         </section>
-        <section id="programs">
-          <Programs />
-        </section>
         <section id="placements">
           <Stats />
         </section>
+        <section id="programs">
+          <Programs />
+        </section>
+        
         <section id="testimonials">
           <Testimonials />
         </section>
